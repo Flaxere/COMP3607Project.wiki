@@ -23,13 +23,24 @@ This project brings a solution to making the process of grading multiple assignm
 
 * Users are allowed to upload zipped files containing java files that are extracted and processed for type validation.
 
-* 
+* Users are granted an automatically generated feedback form with graded methods, accessors, constructors, etc.
+
 
 ### Non-Functional Requirements
 
-* Boost program performance by maximizing CPU performance
+* Boost program performance by maximizing CPU performance.
 
-### Use Cases 
+* The application would ensure reliability in that no loss of data would occur during generation of feedback.
+
+## Use Cases 
+
+* **Success**
+
+> A student or teacher first adds all of the java files needed into a zipped folder. They then upload this folder into the grader where it is checked to see if there are files inside of it. If there are java files, they are traversed and ran against the criteria listed for the content inside each class file. The grader checks to see how many of these criterion are met and assigns grades for each one. The grader then creates a PDF file containing all the feedback gained and displays it to the user.
+
+* **Failure**
+
+> A student or teacher first adds all of the java files needed into a zipped folder. 
 
 ### Target Students *
 
