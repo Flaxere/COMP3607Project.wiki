@@ -3,7 +3,7 @@ Welcome to the Jura Tempest Foundation's Github Wiki!
 
 ### Team Members
 * Mark Lessey 
-* Che Salazar
+* Ché Salazar
 * Jared DeFour
 * Kenwyn Simon
 * Alindo Goberdhan
