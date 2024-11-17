@@ -27,6 +27,7 @@ This project brings a solution to making the process of grading multiple assignm
 
 ### Non-Functional Requirements
 
+* Boost program performance by maximizing CPU performance
 
 ### Use Cases 
 
