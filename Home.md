@@ -10,14 +10,23 @@ Welcome to the Jura Tempest Foundation's Github Wiki!
 * Jonathon Williams
 
 ### Scope 
-Our group will build an application that grades file submissions for a particularly defined scope. All users of this application would be able to upload assignments as zipped files and would receive feedback based on the work they have submitted in the form of a PDF file.
+Our group will develop an application that automatically grades file submissions for a particularly defined scope. The application will evaluate submitted projects based off of the grading criteria and provide feedback based on the work they have submitted. Users of this application would mostly include course lecturers or teaching assistants, but students would be able to utilize it also.
 
 ### Purpose
-This application will be used mostly by course lecturers to make grading of assignments far simpler, saving time and effort. 
+This project brings a solution to making the process of grading multiple assignment submissions more streamlined, reducing the amount of manual grading which can harbor human error or cause delays in students' feedback.
 
 # Analysis
 
-### Requirements
+## Requirements
+
+### Functional Requirements
+
+* Users are allowed to upload zipped files containing java files that are extracted and processed for type validation.
+
+* 
+
+### Non-Functional Requirements
+
 
 ### Use Cases 
 
