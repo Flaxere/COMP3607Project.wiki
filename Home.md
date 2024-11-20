@@ -10,10 +10,10 @@ Welcome to the Jura Tempest Foundation's Github Wiki!
 * Jonathon Williams
 
 ### Scope 
-Our group will develop an application that automatically grades file submissions for a particularly defined scope. The application will evaluate submitted projects based off of the grading criteria and provide feedback based on the work they have submitted. Users of this application would mostly include course lecturers or teaching assistants, but students would be able to utilize it also.
+The scope of the Tempest Foundation’s project is to satisfy the criterion of accepting a zip file which contains all received submissions, and perform tests on the acquired files. The application will begin by reading all Java files contained within a student submission simultaneously, with the use of multi-threading. The program will continue by performing Compilation tasks which determine whether or not the assignment files can compile. After which, our application will analyze the classes, including all methods and variables and associate each with a given mark based on the assignment criteria. Upon program completion, several PDF reports will be generated in the Submissions folder, under the student’s ID number. Finally, a separate report will be generated to view System Overhead for each Test Evaluation of our project.
 
 ### Purpose
-This project brings a solution to making the process of grading multiple assignment submissions more streamlined, reducing the amount of manual grading which can harbor human error or cause delays in students' feedback.
+This project brings a solution to making the process of grading multiple assignment submissions more streamlined, reducing the amount of manual grading which can harbor human error or cause delays in students' feedback all while using minimal processing power by the device.
 
 # Analysis
 
@@ -40,7 +40,7 @@ This project brings a solution to making the process of grading multiple assignm
 
 * **Failure**
 
-> A student or teacher first adds all of the java files needed into a zipped folder. 
+> A student or teacher first adds all of the java files needed into a zipped folder and uploads to the grader. If the grader does not accept the file type, it returns a  
 
 ### Target Students *
 
