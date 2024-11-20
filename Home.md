@@ -40,13 +40,18 @@ This project brings a solution to making the process of grading multiple assignm
 
 * **Failure**
 
-> A student or teacher first adds all of the java files needed into a zipped folder and uploads to the grader. If the grader does not accept the file type, it returns a  
+> A student or teacher first adds all of the java files needed into a zipped folder and uploads to the grader. If the grader does not receive the correct file types, it would not continue any further.
+
 
 ### Target Students *
 
 # Design 
 
 ### Design Patterns
+
+* Facade was used in the 
+
+* Factory
 
 ### Class Diagram
 
