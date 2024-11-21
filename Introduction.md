@@ -14,15 +14,3 @@ The scope of the Tempest Foundation’s project is to satisfy the criterion of a
 
 ### Purpose
 This project brings a solution to making the process of grading multiple assignment submissions more streamlined, reducing the amount of manual grading which can harbor human error or cause delays in students' feedback all while using minimal processing power by the device.
-
-# Implementation
-
-### Instructions
-
-     How to run/Requirements for running
-
-# Testing and Evaluation
-
-### Test Cases and Suites 
-
-### {Demo Video Link}
