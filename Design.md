@@ -1,3 +1,7 @@
+***
+# This page includes the design patterns, class diagram and the SOLID inheritance of the project.
+*** 
+
 # Design 
 
 ### Design Patterns
