@@ -49,9 +49,9 @@ This project brings a solution to making the process of grading multiple assignm
 
 ### Design Patterns
 
-* Facade was used in the 
+* Facade was used in this design so as to delegate the file processing and grading functionality without showing to the client too much of the internal functionality being shown to the user. A single point of entry for the application's functionality of accepting and extracting zip files, grading files based on pre-given criteria, and producing feedback for the grades in the form of a pdf.
 
-* Factory
+* Factory Pattern provided a means for the code to generate 
 
 ### Class Diagram
 
