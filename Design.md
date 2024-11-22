@@ -11,8 +11,9 @@
 * Factory Pattern provided a means for the us to generate different test criteria for use by the grading functionality. The tests would all implement the "Test.java" interface for the sake of making the creation of future test types easier. This pattern helped with improving the scalability and extensibility of the project because of its nature in allowing future developers the option to extend components with new grading criteria.
 
 ### Class Diagram
-
+![TempestClassDiagram](https://github.com/user-attachments/assets/c2e24af5-8697-46d6-ac19-5e22459c8cd1)
 ### SOLID Adherence
 
 ### Java Docs API documentation
 https://mark1lessey.github.io/apidocs/
+
