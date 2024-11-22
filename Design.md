@@ -12,7 +12,6 @@
 
 ### Class Diagram
 ![TempestClassDiagram](https://github.com/user-attachments/assets/c2e24af5-8697-46d6-ac19-5e22459c8cd1)
-### SOLID Adherence
 
 ### Java Docs API documentation
 https://mark1lessey.github.io/apidocs/
